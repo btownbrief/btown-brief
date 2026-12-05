@@ -1,41 +1,41 @@
 {
- "generated": "2026-11-26T22:15:44-05:00",
+ "generated": "2026-12-04T21:39:32-05:00",
  "sources": {
   "bca": {
    "label": "Burlington City Arts",
    "count": 22,
-   "seconds": 5.8
+   "seconds": 5.5
   },
   "breweries": {
    "label": "Breweries & Taprooms",
-   "count": 73,
-   "seconds": 4.7
+   "count": 68,
+   "seconds": 5.0
   },
   "brownell": {
    "label": "Brownell Library",
-   "count": 86,
-   "seconds": 3.1
+   "count": 82,
+   "seconds": 3.4
   },
   "champlainvalley": {
    "label": "Champlain Valley (WFFF calendar)",
-   "count": 100,
-   "seconds": 2.7
+   "count": 130,
+   "seconds": 2.6
   },
   "churchst": {
    "label": "Church Street Marketplace",
-   "count": 127,
-   "seconds": 3.2
+   "count": 73,
+   "seconds": 1.7
   },
   "echo": {
    "label": "ECHO Leahy Center",
-   "count": 22,
-   "seconds": 3.7
+   "count": 24,
+   "seconds": 4.0
   },
   "eventbrite": {
    "label": "Eventbrite",
    "count": 0,
-   "error": "fetch failed after 3 tries: https://www.eventbrite.com/d/vt--burlington/all-events/?start_date=2026-11-26&end_date=2027-01-25&page=1 (HTTP Error 405: Not Allowed)",
-   "staleDays": 1
+   "error": "fetch failed after 3 tries: https://www.eventbrite.com/d/vt--burlington/all-events/?start_date=2026-12-04&end_date=2027-02-02&page=1 (HTTP Error 405: Not Allowed)",
+   "staleDays": 8
   },
   "facebook": {
    "label": "Facebook (manual drops)",
@@ -45,32 +45,32 @@
   "farmersmarket": {
    "label": "Burlington Farmers Market",
    "count": 0,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "fletcherfree": {
    "label": "Fletcher Free Library",
-   "count": 179,
-   "seconds": 65.7
+   "count": 178,
+   "seconds": 71.0
   },
   "flynn": {
    "label": "The Flynn",
-   "count": 3,
-   "seconds": 0.4
+   "count": 4,
+   "seconds": 0.3
   },
   "generator": {
    "label": "Generator Makerspace",
    "count": 16,
-   "seconds": 32.0
+   "seconds": 33.1
   },
   "greenfc": {
    "label": "Vermont Green FC",
    "count": 0,
-   "seconds": 2.9
+   "seconds": 2.4
   },
   "helloburlington": {
    "label": "Hello Burlington",
-   "count": 727,
-   "seconds": 38.7
+   "count": 666,
+   "seconds": 35.3
   },
   "higherground": {
    "label": "Higher Ground",
@@ -79,28 +79,28 @@
   },
   "instagram": {
    "label": "Instagram (Scrape Creators)",
-   "count": 1,
-   "seconds": 16.9
+   "count": 4,
+   "seconds": 16.0
   },
   "loveburlington": {
    "label": "Love Burlington",
-   "count": 543,
-   "seconds": 82.4
+   "count": 504,
+   "seconds": 74.9
   },
   "meetup": {
    "label": "Meetup",
-   "count": 55,
-   "seconds": 120.7
+   "count": 60,
+   "seconds": 108.5
   },
   "monkeyhouse": {
    "label": "The Monkey House",
-   "count": 14,
-   "seconds": 0.1
+   "count": 12,
+   "seconds": 0.2
   },
   "parksrec": {
    "label": "Burlington Parks & Rec",
-   "count": 168,
-   "seconds": 15.4
+   "count": 158,
+   "seconds": 15.7
   },
   "radiobean": {
    "label": "Radio Bean",
@@ -109,55 +109,99 @@
   },
   "sblibrary": {
    "label": "South Burlington Public Library",
-   "count": 96,
-   "seconds": 7.4
+   "count": 109,
+   "seconds": 11.6
   },
   "sbrec": {
    "label": "South Burlington Rec & Parks",
-   "count": 22,
-   "seconds": 22.1
+   "count": 24,
+   "seconds": 21.9
   },
   "sevendays": {
    "label": "Seven Days",
    "count": 0,
    "error": "HTTP Error 429: Too Many Requests",
-   "staleDays": 8
+   "staleDays": 16
   },
   "shelburnemuseum": {
    "label": "Shelburne Museum",
-   "count": 54,
-   "seconds": 3.1
+   "count": 45,
+   "seconds": 1.1
   },
   "uvm": {
    "label": "UVM & Colleges",
-   "count": 248,
-   "seconds": 8.3
+   "count": 277,
+   "seconds": 12.4
   },
   "uvmbored": {
    "label": "UVM Bored",
-   "count": 158,
+   "count": 186,
    "seconds": 0.1
   },
   "vcc": {
    "label": "Vermont Comedy Club",
-   "count": 45,
-   "seconds": 58.2
+   "count": 42,
+   "seconds": 55.6
   },
   "winooskilibrary": {
    "label": "Winooski Memorial Library",
-   "count": 27,
-   "seconds": 0.5
+   "count": 22,
+   "seconds": 0.4
   }
  },
- "gathered": 2786,
- "afterDedup": 1487,
- "duplicatesMerged": 1299,
- "final": 2162,
- "firecrawlCalls": 10,
+ "gathered": 2706,
+ "afterDedup": 1494,
+ "duplicatesMerged": 1212,
+ "final": 2047,
+ "firecrawlCalls": 11,
  "mergeLog": [
   {
    "kept": {
+    "title": "Tarot for Wellbeing: The Magic of Self-Discovery",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "kept": {
+    "title": "Empowerment Self Defense Study Break!",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "kept": {
     "title": "De-stress at the Libraries: Coffee, tea, and snacks",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "kept": {
+    "title": "Take 20: Relax with Ear Acupuncture at The Rest Stop",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "kept": {
+    "title": "Stretch Out, Don't Stress Out",
     "source": "uvm"
    },
    "merged_sources": [
@@ -234,7 +278,7 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
+    "title": "Super Smash Tuesdays",
     "source": "churchst"
    },
    "merged_sources": [
@@ -245,12 +289,12 @@
   },
   {
    "kept": {
-    "title": "Super Smash Tuesdays",
-    "source": "churchst"
+    "title": "Study Break Coloring",
+    "source": "uvm"
    },
    "merged_sources": [
-    "churchst",
-    "loveburlington"
+    "uvm",
+    "uvmbored"
    ],
    "date": "2026-12-15"
   },
@@ -268,6 +312,17 @@
   {
    "kept": {
     "title": "Sculpt HIIT and Flow",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "kept": {
+    "title": "Sounds of the Season",
     "source": "uvm"
    },
    "merged_sources": [
@@ -300,7 +355,51 @@
   },
   {
    "kept": {
+    "title": "Take 20: Relax with Ear Acupuncture at The Rest Stop",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "kept": {
+    "title": "Tarot for Wellbeing: The Magic of Self-Discovery",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "kept": {
     "title": "Let's Talk at WAGE",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "kept": {
+    "title": "Stretch Out, Don't Stress Out",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "kept": {
+    "title": "Late Night Breakfast",
     "source": "uvm"
    },
    "merged_sources": [
@@ -389,17 +488,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2026-12-16"
-  },
-  {
-   "kept": {
     "title": "Lit Club Poetry* Open Mic",
     "source": "churchst"
    },
@@ -423,6 +511,50 @@
   {
    "kept": {
     "title": "De-stress at the Libraries: Puzzles",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "kept": {
+    "title": "Study Break Coloring",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "kept": {
+    "title": "Empowerment Self Defense Study Break!",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "kept": {
+    "title": "Take 20: Relax with Ear Acupuncture at The Rest Stop",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "kept": {
+    "title": "Stretch Out, Don't Stress Out",
     "source": "uvm"
    },
    "merged_sources": [
@@ -493,7 +625,6 @@
    },
    "merged_sources": [
     "bca",
-    "churchst",
     "helloburlington",
     "loveburlington",
     "uvm",
@@ -547,7 +678,29 @@
   },
   {
    "kept": {
+    "title": "Study Break Coloring",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "kept": {
     "title": "Katelyn Tarver",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "kept": {
+    "title": "Stretch Out, Don't Stress Out",
     "source": "uvm"
    },
    "merged_sources": [
@@ -591,14 +744,14 @@
   },
   {
    "kept": {
-    "title": "Weekend Countdown",
-    "source": "loveburlington"
+    "title": "Friday Night Glice Skating",
+    "source": "bca"
    },
    "merged_sources": [
-    "helloburlington",
+    "bca",
     "loveburlington"
    ],
-   "date": "2026-12-17"
+   "date": "2026-12-18"
   },
   {
    "kept": {
@@ -630,7 +783,7 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
+    "title": "Live DJ at Ri Ra!",
     "source": "churchst"
    },
    "merged_sources": [
@@ -641,12 +794,34 @@
   },
   {
    "kept": {
-    "title": "Live DJ at Ri Ra!",
-    "source": "churchst"
+    "title": "Study Break Coloring",
+    "source": "uvm"
    },
    "merged_sources": [
-    "churchst",
-    "loveburlington"
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "kept": {
+    "title": "Contra Dance in Shelburne, VT",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "kept": {
+    "title": "Stretch Out, Don't Stress Out",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
    ],
    "date": "2026-12-18"
   },
@@ -725,17 +900,6 @@
    "merged_sources": [
     "helloburlington",
     "vcc"
-   ],
-   "date": "2026-12-19"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
    ],
    "date": "2026-12-19"
   },
@@ -867,17 +1031,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2026-12-20"
-  },
-  {
-   "kept": {
     "title": "Santa Visits",
     "source": "churchst"
    },
@@ -946,17 +1099,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2026-12-21"
-  },
-  {
-   "kept": {
     "title": "Postcard Club",
     "source": "loveburlington"
    },
@@ -984,17 +1126,6 @@
    },
    "merged_sources": [
     "fletcherfree",
-    "loveburlington"
-   ],
-   "date": "2026-12-22"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
     "loveburlington"
    ],
    "date": "2026-12-22"
@@ -1034,17 +1165,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2026-12-23"
-  },
-  {
-   "kept": {
     "title": "TRIVIA NIGHT",
     "source": "churchst"
    },
@@ -1075,17 +1195,6 @@
     "loveburlington"
    ],
    "date": "2026-12-23"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2026-12-24"
   },
   {
    "kept": {
@@ -1133,28 +1242,6 @@
   },
   {
    "kept": {
-    "title": "Weekend Countdown",
-    "source": "loveburlington"
-   },
-   "merged_sources": [
-    "helloburlington",
-    "loveburlington"
-   ],
-   "date": "2026-12-24"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2026-12-25"
-  },
-  {
-   "kept": {
     "title": "Live DJ at Ri Ra!",
     "source": "churchst"
    },
@@ -1182,17 +1269,6 @@
    },
    "merged_sources": [
     "echo",
-    "loveburlington"
-   ],
-   "date": "2026-12-26"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
     "loveburlington"
    ],
    "date": "2026-12-26"
@@ -1243,17 +1319,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2026-12-27"
-  },
-  {
-   "kept": {
     "title": "Pups & Pints in the Old Tap Room",
     "source": "breweries"
    },
@@ -1274,17 +1339,6 @@
     "loveburlington"
    ],
    "date": "2026-12-27"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2026-12-28"
   },
   {
    "kept": {
@@ -1332,17 +1386,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2026-12-29"
-  },
-  {
-   "kept": {
     "title": "Super Smash Tuesdays",
     "source": "churchst"
    },
@@ -1373,17 +1416,6 @@
     "loveburlington"
    ],
    "date": "2026-12-29"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2026-12-30"
   },
   {
    "kept": {
@@ -1425,6 +1457,11 @@
    },
    "merged_sources": [
     "bca",
+    "churchst",
+    "helloburlington",
+    "loveburlington",
+    "uvm",
+    "uvmbored",
     "vcc"
    ],
    "date": "2026-12-31"
@@ -1444,11 +1481,12 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
+    "title": "Glow into the New Year",
+    "source": "echo"
    },
    "merged_sources": [
-    "churchst",
+    "echo",
+    "helloburlington",
     "loveburlington"
    ],
    "date": "2026-12-31"
@@ -1489,17 +1527,6 @@
   },
   {
    "kept": {
-    "title": "Weekend Countdown",
-    "source": "loveburlington"
-   },
-   "merged_sources": [
-    "helloburlington",
-    "loveburlington"
-   ],
-   "date": "2026-12-31"
-  },
-  {
-   "kept": {
     "title": "Library Closed: New Year's Day",
     "source": "fletcherfree"
    },
@@ -1507,17 +1534,6 @@
     "fletcherfree",
     "uvm",
     "uvmbored"
-   ],
-   "date": "2027-01-01"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
    ],
    "date": "2027-01-01"
   },
@@ -1543,17 +1559,6 @@
     "uvmbored"
    ],
    "date": "2027-01-01"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-02"
   },
   {
    "kept": {
@@ -1588,39 +1593,6 @@
     "uvmbored"
    ],
    "date": "2027-01-02"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-03"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-04"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-05"
   },
   {
    "kept": {
@@ -1657,10 +1629,11 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
+    "title": "Trash for the Trope: A Romance Lover's Book Club",
     "source": "churchst"
    },
    "merged_sources": [
+    "champlainvalley",
     "churchst",
     "loveburlington"
    ],
@@ -1712,33 +1685,11 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-07"
-  },
-  {
-   "kept": {
     "title": "Thirsty Thursday",
     "source": "churchst"
    },
    "merged_sources": [
     "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-07"
-  },
-  {
-   "kept": {
-    "title": "Weekend Countdown",
-    "source": "loveburlington"
-   },
-   "merged_sources": [
-    "helloburlington",
     "loveburlington"
    ],
    "date": "2027-01-07"
@@ -1751,7 +1702,10 @@
    "merged_sources": [
     "bca",
     "churchst",
-    "loveburlington"
+    "helloburlington",
+    "loveburlington",
+    "uvm",
+    "uvmbored"
    ],
    "date": "2027-01-08"
   },
@@ -1791,17 +1745,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-09"
-  },
-  {
-   "kept": {
     "title": "Live DJ at Ri Ra!",
     "source": "churchst"
    },
@@ -1835,28 +1778,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-10"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-11"
-  },
-  {
-   "kept": {
     "title": "Collage Collective",
     "source": "loveburlington"
    },
@@ -1865,17 +1786,6 @@
     "loveburlington"
    ],
    "date": "2027-01-11"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-12"
   },
   {
    "kept": {
@@ -1901,7 +1811,7 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
+    "title": "TRIVIA NIGHT",
     "source": "churchst"
    },
    "merged_sources": [
@@ -1912,12 +1822,12 @@
   },
   {
    "kept": {
-    "title": "TRIVIA NIGHT",
-    "source": "churchst"
+    "title": "Spotlight 802: Dr. Marlene Tromp - UVM President",
+    "source": "sbrec"
    },
    "merged_sources": [
-    "churchst",
-    "loveburlington"
+    "helloburlington",
+    "sbrec"
    ],
    "date": "2027-01-13"
   },
@@ -1960,17 +1870,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-14"
-  },
-  {
-   "kept": {
     "title": "Thirsty Thursday",
     "source": "churchst"
    },
@@ -1982,33 +1881,11 @@
   },
   {
    "kept": {
-    "title": "Weekend Countdown",
-    "source": "loveburlington"
-   },
-   "merged_sources": [
-    "helloburlington",
-    "loveburlington"
-   ],
-   "date": "2027-01-14"
-  },
-  {
-   "kept": {
     "title": "Art Amplified: Willverine",
     "source": "bca"
    },
    "merged_sources": [
     "bca",
-    "loveburlington"
-   ],
-   "date": "2027-01-15"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
     "loveburlington"
    ],
    "date": "2027-01-15"
@@ -2034,17 +1911,6 @@
     "uvmbored"
    ],
    "date": "2027-01-15"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-16"
   },
   {
    "kept": {
@@ -2094,17 +1960,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-17"
-  },
-  {
-   "kept": {
     "title": "Library Closed: Martin Luther King Jr Day",
     "source": "fletcherfree"
    },
@@ -2113,28 +1968,6 @@
     "uvm"
    ],
    "date": "2027-01-18"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-18"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-19"
   },
   {
    "kept": {
@@ -2208,7 +2041,7 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
+    "title": "TRIVIA NIGHT",
     "source": "churchst"
    },
    "merged_sources": [
@@ -2219,12 +2052,12 @@
   },
   {
    "kept": {
-    "title": "TRIVIA NIGHT",
-    "source": "churchst"
+    "title": "Bluegrass Nights",
+    "source": "breweries"
    },
    "merged_sources": [
-    "churchst",
-    "loveburlington"
+    "breweries",
+    "helloburlington"
    ],
    "date": "2027-01-20"
   },
@@ -2246,17 +2079,6 @@
    },
    "merged_sources": [
     "fletcherfree",
-    "loveburlington"
-   ],
-   "date": "2027-01-21"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
     "loveburlington"
    ],
    "date": "2027-01-21"
@@ -2285,28 +2107,6 @@
   },
   {
    "kept": {
-    "title": "Weekend Countdown",
-    "source": "loveburlington"
-   },
-   "merged_sources": [
-    "helloburlington",
-    "loveburlington"
-   ],
-   "date": "2027-01-21"
-  },
-  {
-   "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-22"
-  },
-  {
-   "kept": {
     "title": "Live DJ at Ri Ra!",
     "source": "churchst"
    },
@@ -2318,14 +2118,14 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
+    "title": "Coffee and Code",
+    "source": "uvm"
    },
    "merged_sources": [
-    "churchst",
-    "loveburlington"
+    "uvm",
+    "uvmbored"
    ],
-   "date": "2027-01-23"
+   "date": "2027-01-22"
   },
   {
    "kept": {
@@ -2362,17 +2162,6 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
-    "source": "churchst"
-   },
-   "merged_sources": [
-    "churchst",
-    "loveburlington"
-   ],
-   "date": "2027-01-24"
-  },
-  {
-   "kept": {
     "title": "Queer/LGBTQ+ Horror Book Club",
     "source": "churchst"
    },
@@ -2384,122 +2173,240 @@
   },
   {
    "kept": {
-    "title": "Burlington Illuminated",
+    "title": "Super Smash Tuesdays",
     "source": "churchst"
    },
    "merged_sources": [
     "churchst",
     "loveburlington"
    ],
-   "date": "2027-01-25"
+   "date": "2027-01-26"
+  },
+  {
+   "kept": {
+    "title": "Winter ActivitiesFest 2027",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2027-01-26"
+  },
+  {
+   "kept": {
+    "title": "Sculpt HIIT and Flow",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2027-01-26"
+  },
+  {
+   "kept": {
+    "title": "Sustainable AI for a Sustainable World talk ft. Tevfik Kosar",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2027-01-26"
+  },
+  {
+   "kept": {
+    "title": "Burlington Illuminated: The Land Moves You",
+    "source": "bca"
+   },
+   "merged_sources": [
+    "bca",
+    "churchst",
+    "loveburlington"
+   ],
+   "date": "2027-01-27"
+  },
+  {
+   "kept": {
+    "title": "TRIVIA NIGHT",
+    "source": "churchst"
+   },
+   "merged_sources": [
+    "churchst",
+    "loveburlington"
+   ],
+   "date": "2027-01-27"
+  },
+  {
+   "kept": {
+    "title": "Spring Study Abroad Fair",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2027-01-27"
+  },
+  {
+   "kept": {
+    "title": "Winter ActivitiesFest 2027",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2027-01-27"
+  },
+  {
+   "kept": {
+    "title": "Citizen Cider Trivia Night",
+    "source": "loveburlington"
+   },
+   "merged_sources": [
+    "helloburlington",
+    "loveburlington"
+   ],
+   "date": "2027-01-27"
+  },
+  {
+   "kept": {
+    "title": "Italian Conversation Group",
+    "source": "fletcherfree"
+   },
+   "merged_sources": [
+    "fletcherfree",
+    "loveburlington"
+   ],
+   "date": "2027-01-28"
+  },
+  {
+   "kept": {
+    "title": "Thirsty Thursday",
+    "source": "churchst"
+   },
+   "merged_sources": [
+    "churchst",
+    "loveburlington"
+   ],
+   "date": "2027-01-28"
+  },
+  {
+   "kept": {
+    "title": "Stuff Swap",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2027-01-28"
+  },
+  {
+   "kept": {
+    "title": "Winter ActivitiesFest 2027",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2027-01-28"
+  },
+  {
+   "kept": {
+    "title": "Open Studio",
+    "source": "loveburlington"
+   },
+   "merged_sources": [
+    "helloburlington",
+    "loveburlington"
+   ],
+   "date": "2027-01-28"
+  },
+  {
+   "kept": {
+    "title": "Live DJ at Ri Ra!",
+    "source": "churchst"
+   },
+   "merged_sources": [
+    "churchst",
+    "loveburlington"
+   ],
+   "date": "2027-01-29"
+  },
+  {
+   "kept": {
+    "title": "Live DJ at Ri Ra!",
+    "source": "churchst"
+   },
+   "merged_sources": [
+    "churchst",
+    "loveburlington"
+   ],
+   "date": "2027-01-30"
+  },
+  {
+   "kept": {
+    "title": "Burlington Winter Farmers Market",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "breweries",
+    "loveburlington",
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2027-01-30"
+  },
+  {
+   "kept": {
+    "title": "Sculpt HIIT and Flow",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2027-01-30"
+  },
+  {
+   "kept": {
+    "title": "Documents and Details: Raul Hilberg at 100",
+    "source": "uvm"
+   },
+   "merged_sources": [
+    "uvm",
+    "uvmbored"
+   ],
+   "date": "2027-02-01"
+  },
+  {
+   "kept": {
+    "title": "Super Smash Tuesdays",
+    "source": "churchst"
+   },
+   "merged_sources": [
+    "churchst",
+    "loveburlington"
+   ],
+   "date": "2027-02-02"
+  },
+  {
+   "kept": {
+    "title": "Open Studio",
+    "source": "loveburlington"
+   },
+   "merged_sources": [
+    "helloburlington",
+    "loveburlington"
+   ],
+   "date": "2027-02-02"
   }
  ],
  "changes": [
-  {
-   "id": "ddb77d97bb60",
-   "title": "Children's Story Time ﻿With Christine﻿",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "6c40467c12e1",
-   "title": "Yarn & Yak",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "96abf8d4cf43",
-   "title": "The All-Inclusive Dyke-Tacular",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "29e4749af66d",
-   "title": "Yarn Crafters Group",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "82b0a24241a4",
-   "title": "Midweek Dharma",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "d85c8f95a1dd",
-   "title": "Community Cooking",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "a95d89ec7c43",
-   "title": "Recovery Dharma",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "4afac4f9f685",
-   "title": "Trivia",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "25b4a5ed324b",
-   "title": "Standup Open Mic",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "2f45a5ec0ca1",
-   "title": "Jazz Night with Ray Vega",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "0a157f776c25",
-   "title": "Jazz Jam",
-   "date": "2026-12-30",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "a8d679bdd01c",
-   "title": "BTV Clean Up Crew",
-   "date": "2026-12-31",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "73d482f9cd88",
-   "title": "Baby & Me Class",
-   "date": "2026-12-31",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "7afc327d5420",
-   "title": "Duplicate Bridge Games",
-   "date": "2026-12-31",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
-  {
-   "id": "8cd51286271a",
-   "title": "Friendly Game of Bridge",
-   "date": "2026-12-31",
-   "change": "source-down",
-   "lastSeen": "2026-11-18T13:21:41-05:00"
-  },
   {
    "id": "1881295e73a0",
    "title": "Trivia Night",
@@ -2555,6 +2462,18 @@
    "date": "2027-01-01",
    "change": "source-down",
    "lastSeen": "2026-11-18T13:21:41-05:00"
+  },
+  {
+   "id": "b003c3987c46",
+   "title": "Drop-In Advanced Pickleball",
+   "date": "2027-01-01",
+   "change": "dropped"
+  },
+  {
+   "id": "81ba51aaf2b7",
+   "title": "Drop-In Intermediate Pickleball",
+   "date": "2027-01-01",
+   "change": "dropped"
   },
   {
    "id": "c91591f4987c",
@@ -2667,6 +2586,13 @@
    "date": "2027-01-03",
    "change": "source-down",
    "lastSeen": "2026-11-18T13:21:41-05:00"
+  },
+  {
+   "id": "9eb4799bf713",
+   "title": "Tree ID and Natural History Tour of Oakledge",
+   "date": "2027-01-03",
+   "change": "source-down",
+   "lastSeen": "2026-11-25T22:05:36-05:00"
   },
   {
    "id": "88ddfd34ea1e",
@@ -3005,6 +2931,12 @@
    "lastSeen": "2026-11-18T13:21:41-05:00"
   },
   {
+   "id": "6205e895b54e",
+   "title": "Weekend Countdown",
+   "date": "2027-01-07",
+   "change": "dropped"
+  },
+  {
    "id": "09e434d07021",
    "title": "Duplicate Bridge Games",
    "date": "2027-01-07",
@@ -3024,6 +2956,13 @@
    "date": "2027-01-07",
    "change": "source-down",
    "lastSeen": "2026-11-18T13:21:41-05:00"
+  },
+  {
+   "id": "620b8930b000",
+   "title": "Starting Seeds in Winter: What, When and How to Winter Sow",
+   "date": "2027-01-07",
+   "change": "source-down",
+   "lastSeen": "2026-11-25T22:05:36-05:00"
   },
   {
    "id": "2ae75e2c4f87",
@@ -3131,6 +3070,13 @@
    "lastSeen": "2026-11-18T13:21:41-05:00"
   },
   {
+   "id": "6b57ad263bb6",
+   "title": "Winter on the Farm Playdate",
+   "date": "2027-01-09",
+   "change": "source-down",
+   "lastSeen": "2026-11-25T22:05:36-05:00"
+  },
+  {
    "id": "52008a6df193",
    "title": "French Story Time",
    "date": "2027-01-09",
@@ -3206,6 +3152,13 @@
    "date": "2027-01-10",
    "change": "source-down",
    "lastSeen": "2026-11-18T13:21:41-05:00"
+  },
+  {
+   "id": "d7437dee1399",
+   "title": "Burlington VT Wedding Show",
+   "date": "2027-01-10",
+   "change": "source-down",
+   "lastSeen": "2026-11-25T22:05:36-05:00"
   },
   {
    "id": "eb21b7de2ed7",
@@ -3332,6 +3285,13 @@
    "date": "2027-01-12",
    "change": "source-down",
    "lastSeen": "2026-11-18T13:21:41-05:00"
+  },
+  {
+   "id": "91f5d393013c",
+   "title": "Brewing Better Business: Stacks of Connections (VT)",
+   "date": "2027-01-12",
+   "change": "source-down",
+   "lastSeen": "2026-11-25T22:05:36-05:00"
   },
   {
    "id": "fb560a167acc",
@@ -3467,6 +3427,13 @@
    "lastSeen": "2026-11-18T13:21:41-05:00"
   },
   {
+   "id": "738d0e0df23f",
+   "title": "Mushroom Medicine",
+   "date": "2027-01-13",
+   "change": "source-down",
+   "lastSeen": "2026-11-25T22:05:36-05:00"
+  },
+  {
    "id": "3306d873c9d1",
    "title": "Midweek Dharma",
    "date": "2027-01-13",
@@ -3542,6 +3509,12 @@
    "date": "2027-01-14",
    "change": "source-down",
    "lastSeen": "2026-11-18T13:21:41-05:00"
+  },
+  {
+   "id": "40ac8ae1d42a",
+   "title": "Weekend Countdown",
+   "date": "2027-01-14",
+   "change": "dropped"
   },
   {
    "id": "abf97bd29751",
@@ -3677,6 +3650,13 @@
    "lastSeen": "2026-11-18T13:21:41-05:00"
   },
   {
+   "id": "d23ff1a715b4",
+   "title": "Granola Making, from Seed to Snack",
+   "date": "2027-01-16",
+   "change": "source-down",
+   "lastSeen": "2026-11-25T22:05:36-05:00"
+  },
+  {
    "id": "82408b6248d9",
    "title": "Chess Club",
    "date": "2027-01-16",
@@ -3794,6 +3774,32 @@
    "date": "2027-01-17",
    "change": "source-down",
    "lastSeen": "2026-11-18T13:21:41-05:00"
+  },
+  {
+   "id": "9f102144c837",
+   "title": "Birding Program",
+   "date": "2027-01-20",
+   "change": "dropped"
+  },
+  {
+   "id": "a2bb4c42aa34",
+   "title": "Weekend Countdown",
+   "date": "2027-01-21",
+   "change": "dropped"
+  },
+  {
+   "id": "9b89d5e8bd4b",
+   "title": "Full Moon Winter Walk & Campfire",
+   "date": "2027-01-22",
+   "change": "source-down",
+   "lastSeen": "2026-11-25T22:05:36-05:00"
+  },
+  {
+   "id": "fdf4f52df6ee",
+   "title": "Tree ID and Natural History Tour of Ethan Allen Park",
+   "date": "2027-01-24",
+   "change": "source-down",
+   "lastSeen": "2026-11-25T22:05:36-05:00"
   }
  ]
 }
